@@ -1079,7 +1079,7 @@ metafile = true
 
 [[files]]
 file = "mods/diegesis-api.pw.toml"
-hash = "9657923b8c4aadeb79f9f6a2be9fe1ba3525bb9b90034f56065b5bb334be5bb7"
+hash = "9ecb1d160274bd49a5da9e9024eb694ad6fbd21fe96d8ed2a9b5033acff6106f"
 metafile = true
 
 [[files]]
@@ -1434,7 +1434,7 @@ metafile = true
 
 [[files]]
 file = "mods/hybrid-api.pw.toml"
-hash = "fdc55b26800127cafd9a88b2bd03615fc49ced589cffb036145d98c029af437f"
+hash = "d2a5dbd90b927d700febdfb08bd2ce5ef1ab5684fa1eee5ca2dc5e1a412f6551"
 metafile = true
 
 [[files]]
@@ -1629,7 +1629,7 @@ metafile = true
 
 [[files]]
 file = "mods/kings-monsters.pw.toml"
-hash = "621837c48d25d0a0fc6d15eada3460c2f45e9c8a597b913359fe47a86604846d"
+hash = "019e5749f3cb85ed33c5a9e0aa637514ac3d1ce0c5317a9f2b3c945c23f6d5a3"
 metafile = true
 
 [[files]]
@@ -1939,7 +1939,7 @@ metafile = true
 
 [[files]]
 file = "mods/obe.pw.toml"
-hash = "156324577ed351ba85e43bdeb4e7095d78bfb533427f941ddbccf080aa155af5"
+hash = "027f6af11dae5f99687350d8971e83d6da3000752814d7a01899e60b896e1904"
 metafile = true
 
 [[files]]
