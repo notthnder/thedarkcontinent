@@ -1,13 +1,13 @@
 name = "Create: Creator Sword"
-filename = "creatorsword-1.0.0.jar"
+filename = "creatorsword-1.0.9.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "4401948ba8b8e608cdeddef751d6a9ba87505021"
+hash = "f3564f4c6d7f689c0049418ecf46aa14197c6482"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8814845
+file-id = 9711536
 project-id = 1269043

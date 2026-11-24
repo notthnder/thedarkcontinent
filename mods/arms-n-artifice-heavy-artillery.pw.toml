@@ -1,13 +1,13 @@
 name = "Arms 'n Artifice: Heavy Artillery"
-filename = "artifice_heavy_artillery-1.21.1-0.2.1.jar"
+filename = "artifice_heavy_artillery-1.21.1-0.2.2.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "241b49e2037f830a8ef3ccc32cdb7da78e563051"
+hash = "b8f6f65184d8dda5a78d161eb9c4aef0ae9e7120"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9534528
+file-id = 9766444
 project-id = 1777174
