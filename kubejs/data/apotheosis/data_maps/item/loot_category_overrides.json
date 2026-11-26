@@ -113,7 +113,9 @@
     "kingsandmonsters:hunters_spear": "apotheosis:trident",
     "kingsandmonsters:bog_iron_hoe": "apotheosis:none",
 
-    "hedges_bestiary:endgelic_judgement": "apotheosis:bow"
+    "hedges_bestiary:endgelic_judgement": "apotheosis:bow",
+
+    "ec_ad:theri_claw_gold": "apotheosis:melee_weapon"
 
   }
 }

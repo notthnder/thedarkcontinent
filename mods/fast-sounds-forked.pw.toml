@@ -1,0 +1,13 @@
+name = "Fast Sounds (Forked)"
+filename = "fastsounds-0.5-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b7b6d80a121b823a6983b6f90c248438dde0793d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9313536
+project-id = 1763897

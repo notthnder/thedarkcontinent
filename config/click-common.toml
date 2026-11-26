@@ -95,6 +95,18 @@
 		#Only changes where it waits, not how often.
 		#Range: 0.0 ~ 1.0
 		homePreference = 0.7
+		#Chance a spotted follower comes down after
+		#you instead of vanishing (0-1, 0 = never).
+		#Range: 0.0 ~ 1.0
+		attackChance = 0.1
+		#Damage per bite (1-20, 2 = one heart).
+		#Off when Entity Causes Damage is off.
+		#Range: 1.0 ~ 20.0
+		attackDamage = 1.0
+		#How long it keeps coming before it gives up
+		#(100-6000 ticks, 20 = 1 second).
+		#Range: 100 ~ 6000
+		attackTimeTicks = 100
 
 	#The demon's sounds.
 	[general.sounds]

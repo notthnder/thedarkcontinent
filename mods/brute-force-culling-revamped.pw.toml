@@ -1,0 +1,13 @@
+name = "Brute Force Culling Revamped"
+filename = "brute_force_culling-neoforge-1.21.1-2.0.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/tZn2RW1V/versions/t7A5MaUI/brute_force_culling-neoforge-1.21.1-2.0.1.jar"
+hash-format = "sha512"
+hash = "70db3f2e6083b21a88344d28753e68ca298e5db4c5a0626610a6fb060f425cec6f0f7f9569dd08140f272214d20aeb07fcb038e3e0676be96f187d921e221f1b"
+
+[update]
+[update.modrinth]
+mod-id = "tZn2RW1V"
+version = "t7A5MaUI"
