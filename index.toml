@@ -9,6 +9,10 @@ file = "config/combat_roll/hud_config.json"
 hash = "a0db0a5e61b67c2f2611079e15c7b24ee62cacd7bbb8f79cf65c98ccdc1c80e5"
 
 [[files]]
+file = "config/eccentrictome-common.toml"
+hash = "8513d4c57f88b5d676cb770703e06f5b947172118554f416a35cffa37636e3c0"
+
+[[files]]
 file = "config/fancymenu/assets/thedarkcontinent_loading_screen.png"
 hash = "bf32db02f340d67ee969929af0773a20ff3a4a9848f4326fcaaece1790671e4a"
 
