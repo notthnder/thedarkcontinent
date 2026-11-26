@@ -411,7 +411,7 @@ hash = "78a4e1c052535a98e4d4d15576d1a9ebac0e605a0b980452139d6b81abcd88cc"
 
 [[files]]
 file = "kubejs/server_scripts/kubejsstudio/recipes.js"
-hash = "471b498a92bb7782009589dac7925ac747de562cfac7e81302b3379d4ead4b3e"
+hash = "6101cfeda4bf1c0a30881042ce05c55c4c043e04496dc2ba6cc45c25b1b1cbd5"
 
 [[files]]
 file = "kubejs/server_scripts/kubejsstudio/recipes.js.bak"
