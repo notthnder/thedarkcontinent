@@ -631,12 +631,7 @@ metafile = true
 
 [[files]]
 file = "mods/arphex.pw.toml"
-hash = "c8c4a22ac6593f4a430842069b6d1736beff6a6d279e71b5c7797201808f1020"
-metafile = true
-
-[[files]]
-file = "mods/arphexprocedurefix.pw.toml"
-hash = "4b5f407d37d0f71920d64692845a12f93de1a38a00865035577638f9577d6fa5"
+hash = "3954263cb577647c4eb5e77c63e7ad1b4a39fe30e10446c947d349f3db4a6650"
 metafile = true
 
 [[files]]
@@ -651,7 +646,7 @@ metafile = true
 
 [[files]]
 file = "mods/asyncparticles.pw.toml"
-hash = "63ffd5c06e3dd114e945d57a995f36c118a6d009dd6bc99197a222101202977b"
+hash = "63a480658fe7579453ce3e18d9a1622d062767ecfb09fdf18ceb6db47b560f23"
 metafile = true
 
 [[files]]
@@ -681,7 +676,7 @@ metafile = true
 
 [[files]]
 file = "mods/badoptimizations.pw.toml"
-hash = "dd56ff2bcc4253d1d70c08333632743fb56cdc4cf5518dc6afc024164633145d"
+hash = "c4f2a9678acf67122dbe6d8bc8c641503cc274305a3d62d86d6ba20d5fb28154"
 metafile = true
 
 [[files]]
@@ -1435,11 +1430,6 @@ hash = "5937d1946e46487beec341600e673d1223a5b489ec74094b55dae24160e833b6"
 metafile = true
 
 [[files]]
-file = "mods/hands-on-vanilla.pw.toml"
-hash = "81141c80042d495076346bc04546f8004f5ea88e77f8a0c2aafe9eea583767da"
-metafile = true
-
-[[files]]
 file = "mods/handson-delight.pw.toml"
 hash = "f4bd317d6781995c6ea89566dbb997652d77af53d842a9451563f60a323deca3"
 metafile = true
@@ -1651,7 +1641,7 @@ metafile = true
 
 [[files]]
 file = "mods/kings-monsters.pw.toml"
-hash = "64984593afd4e0dc9e446dcc68fc9ad1cc15f8a3967426114057009acf216c0f"
+hash = "bd7aa9358128fec1670ecf397ee4514e214e8a860b4559f05322172ed31ce6ab"
 metafile = true
 
 [[files]]
