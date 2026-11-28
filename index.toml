@@ -133,12 +133,16 @@ file = "config/fancymenu/user_variables.db"
 hash = "3d7d4cda73d6bde134a568ccbe4e8d2e7fbe701570012b71fa45acdb2258c823"
 
 [[files]]
+file = "config/l2configs/l2hostility-server.toml"
+hash = "257a364b68d605ebc13a1769dafd05fa92dd5bf6185018b083218e07f751b44b"
+
+[[files]]
 file = "config/lisa-common.toml"
 hash = "9ab55bf2babbaf4a21f334093652430f9948f97cda3dab8356038ae3f42dd13f"
 
 [[files]]
 file = "config/modernfix-mixins.properties"
-hash = "1a7b29c97cb57233ef51892271d1a9ef0295b142e329e6b561a9b78ca6210d31"
+hash = "5ebb053544c3c263358fd4647a838e52a8f03b593b275cb415879cbfac0b29a4"
 
 [[files]]
 file = "config/obe.json"
@@ -676,7 +680,7 @@ metafile = true
 
 [[files]]
 file = "mods/badoptimizations.pw.toml"
-hash = "c4f2a9678acf67122dbe6d8bc8c641503cc274305a3d62d86d6ba20d5fb28154"
+hash = "039e611740e4495025891315da7e89779e5aee9243591a6b06e2c02b36075abf"
 metafile = true
 
 [[files]]
@@ -1246,7 +1250,7 @@ metafile = true
 
 [[files]]
 file = "mods/enhanced-ai.pw.toml"
-hash = "a57cd6261d18dba85370bb4bd9fe10b802cb6f5ff60b8e678d459446483c4f32"
+hash = "75255c1f55640cd17811b31fecf0957256ddf385ebc5a57a8d4a2d53a410377b"
 metafile = true
 
 [[files]]
@@ -1396,7 +1400,7 @@ metafile = true
 
 [[files]]
 file = "mods/geckolib.pw.toml"
-hash = "0a933e834f0f816c326d0abeafaf1aa60310e2a5bc89bc67826cd1ffffce19c9"
+hash = "90c779c96cbee752edc819258caaa6912d8decaff4befc66a0ec170b24a3fdd1"
 metafile = true
 
 [[files]]
@@ -1431,7 +1435,7 @@ metafile = true
 
 [[files]]
 file = "mods/handson-delight.pw.toml"
-hash = "f4bd317d6781995c6ea89566dbb997652d77af53d842a9451563f60a323deca3"
+hash = "8186d6c8cbec9295429b3de4efafb782ef973c5dffcde6606eccfa58740df831"
 metafile = true
 
 [[files]]
@@ -1641,7 +1645,7 @@ metafile = true
 
 [[files]]
 file = "mods/kings-monsters.pw.toml"
-hash = "bd7aa9358128fec1670ecf397ee4514e214e8a860b4559f05322172ed31ce6ab"
+hash = "b38f603475fa0e627f39f0dca66c2bd11ee686d75c1192c5d609e782a8933867"
 metafile = true
 
 [[files]]
@@ -1881,7 +1885,7 @@ metafile = true
 
 [[files]]
 file = "mods/modernfix.pw.toml"
-hash = "1fae139080953d4ac5c894d72b7a8b205cd998dd347963c8ca295762995b32b8"
+hash = "fa50fe257fcd338c12dcfbc5bb145922dbad83b33677c4bb2cda9e4678f55008"
 metafile = true
 
 [[files]]
@@ -1956,7 +1960,7 @@ metafile = true
 
 [[files]]
 file = "mods/obe.pw.toml"
-hash = "027f6af11dae5f99687350d8971e83d6da3000752814d7a01899e60b896e1904"
+hash = "0b0aca84fd9a5414b46747ed10727074371a44c3a5538b7c012faf208beb0263"
 metafile = true
 
 [[files]]
@@ -2416,7 +2420,7 @@ metafile = true
 
 [[files]]
 file = "mods/vb-compat.pw.toml"
-hash = "19305224fb7e261381a1fbbd32e4a00cf8d9f13f151208006b7b4adbfcd195aa"
+hash = "5e33fbf3bf6648685aaf04b416f33fade22ba486a299b4bb49d0c1ea94e2a08d"
 metafile = true
 
 [[files]]
