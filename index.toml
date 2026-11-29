@@ -133,6 +133,10 @@ file = "config/fancymenu/user_variables.db"
 hash = "3d7d4cda73d6bde134a568ccbe4e8d2e7fbe701570012b71fa45acdb2258c823"
 
 [[files]]
+file = "config/immediatelyfast.json"
+hash = "8cc7c7abb485d30acd5ee080c87f3fbb5c5138c9751de9140d9a464981a68629"
+
+[[files]]
 file = "config/l2configs/l2hostility-server.toml"
 hash = "257a364b68d605ebc13a1769dafd05fa92dd5bf6185018b083218e07f751b44b"
 
@@ -142,7 +146,7 @@ hash = "9ab55bf2babbaf4a21f334093652430f9948f97cda3dab8356038ae3f42dd13f"
 
 [[files]]
 file = "config/modernfix-mixins.properties"
-hash = "5ebb053544c3c263358fd4647a838e52a8f03b593b275cb415879cbfac0b29a4"
+hash = "260c6f150c6d9d7eb5d161e2deecbe940566f419548e3d22a10de4376aa227f4"
 
 [[files]]
 file = "config/obe.json"
@@ -514,13 +518,18 @@ hash = "7921e441efb47f6b40228c747cb2aced2ab7459fa8ea639f80806a0e194eb91d"
 metafile = true
 
 [[files]]
+file = "mods/amulet-bag-apotheosis-addon.pw.toml"
+hash = "16661a94c23d6dfdbeb0241a08be8506a14c16e9e6714bdd9a8ae1c82e1c692b"
+metafile = true
+
+[[files]]
 file = "mods/ancient-reforging.pw.toml"
 hash = "e837c2eed86509ad6c97a19553958420ce86839416e1e9640bcc314207464da7"
 metafile = true
 
 [[files]]
 file = "mods/antarchy.pw.toml"
-hash = "041224ecf8565ffe70e8d14a7eca5fd382ca945c2ed3af821376acfc67f6db6c"
+hash = "618a7f49b417a3c4865ecf53cf12382441819140b784cc13fc21fad9d94663e5"
 metafile = true
 
 [[files]]
@@ -635,7 +644,7 @@ metafile = true
 
 [[files]]
 file = "mods/arphex.pw.toml"
-hash = "3954263cb577647c4eb5e77c63e7ad1b4a39fe30e10446c947d349f3db4a6650"
+hash = "b7fcf0cff7efdfc300192b233ccb765e1bc9dba9dc1b2a4bf18ec20c57ddddb1"
 metafile = true
 
 [[files]]
@@ -670,7 +679,7 @@ metafile = true
 
 [[files]]
 file = "mods/azurelib.pw.toml"
-hash = "3b0b0e58e0adc923214fecf0d834ae2ca3f3a2d49bddf1bb4613ac7c38897f5b"
+hash = "657a6084cf1182147733898726828d28583ca4362abd3bdce5b679444a66d17a"
 metafile = true
 
 [[files]]
@@ -920,7 +929,7 @@ metafile = true
 
 [[files]]
 file = "mods/controlling.pw.toml"
-hash = "42ffb6f5835250003da6ca3667ff751709ea295faee43b49c365b0f6c1e8f4d8"
+hash = "266b2697108be0079af340133ffb1e06a2064f72931dfec4d4ce085eaa986b08"
 metafile = true
 
 [[files]]
@@ -945,7 +954,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-aeronautics-gadgets-and-gizmos.pw.toml"
-hash = "3a2390ed14dae4a665beb530fb4296496ddb6c1aac090dc573974977af940ada"
+hash = "6721e4082a70c214687df8503287b6bb24c5e8722666bff6035d4d6fbe4f67dc"
 metafile = true
 
 [[files]]
@@ -1260,12 +1269,12 @@ metafile = true
 
 [[files]]
 file = "mods/entity-model-features.pw.toml"
-hash = "8b954d8baf312e42fbe5b324f966935201648d149a113474170892a7d4c160a6"
+hash = "4181a3b46af80350378d4eb8611be9e39dffe32794b70f0ffee4d414b0cf6a5d"
 metafile = true
 
 [[files]]
 file = "mods/entity-texture-features-fabric.pw.toml"
-hash = "eae10750ed0a056674afed95c354d75da1e9213eaacaa0201d25bdcbe315a1cc"
+hash = "4ad227300807724ae33afe2d4ee08ca6a0176e462185b82c60844c72244b5911"
 metafile = true
 
 [[files]]
@@ -1309,6 +1318,11 @@ hash = "2c88d3eceb7be9c5964ca32c24612ca08d7326b4cb06104e98d56efa777de640"
 metafile = true
 
 [[files]]
+file = "mods/extra-apoth-compat.pw.toml"
+hash = "b4b3524587c3116d0a1ec0200c476831b41b8096d20d68a3d95455bb6b194e03"
+metafile = true
+
+[[files]]
 file = "mods/fancymenu.pw.toml"
 hash = "d5b1739c0964120fe4164db7806150e49ff44ff09b779b33ad61529e1b14eb76"
 metafile = true
@@ -1336,6 +1350,11 @@ metafile = true
 [[files]]
 file = "mods/fastsuite.pw.toml"
 hash = "d857748efebffc9e9291f5f819b542cae659dd65d89f6a551da46e81675a0280"
+metafile = true
+
+[[files]]
+file = "mods/fastvancements-forked.pw.toml"
+hash = "d8be07b2c116fb0aefb565e697cdf809dca8da536bb7d5eaada0d1b2acec477a"
 metafile = true
 
 [[files]]
@@ -1729,6 +1748,11 @@ hash = "d59b2119114e3e6e8c9bbf60ea8fdcf26c2f83cf51fb9b9c04a8ba0222b6f618"
 metafile = true
 
 [[files]]
+file = "mods/lightercitadel-neo.pw.toml"
+hash = "78855b946f5da3173e4f404499021c94f452c131c09fc08b68a96c8195a17b32"
+metafile = true
+
+[[files]]
 file = "mods/lionfish-api.pw.toml"
 hash = "64acab1580ca6edd8b1dd185e914aeee7aa551a88a7cd7f0f9370a82aaadfef6"
 metafile = true
@@ -1746,6 +1770,11 @@ metafile = true
 [[files]]
 file = "mods/lithostitched.pw.toml"
 hash = "c0611d8448bc043f372a008a435e14aa238ba8fca52fd1d79634424576ea9e12"
+metafile = true
+
+[[files]]
+file = "mods/living-wind.pw.toml"
+hash = "a9e2b0ccedaff36babb48c0fd10edc0920ddfd57e31844460e861a27696938c4"
 metafile = true
 
 [[files]]
@@ -2025,7 +2054,7 @@ metafile = true
 
 [[files]]
 file = "mods/placebo.pw.toml"
-hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
+hash = "1762970777e293ba6d7a6a7b43dde2ac87604820e0fd90dd712beb744d068266"
 metafile = true
 
 [[files]]
@@ -2275,7 +2304,7 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
-hash = "65c41d1b44beac0643b10129ec2d6b60f456e8a55c6acf1740a932d39496b973"
+hash = "c3f830995508e4d3c6603c8a2eebe65c1578f5fa8b70856f7b6f436a8b68bb3a"
 metafile = true
 
 [[files]]

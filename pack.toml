@@ -1,12 +1,12 @@
 name = "The Dark Continent"
 author = "Thnder"
-version = "1.4"
+version = "1.5"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "cad410e291690c92c72c102ef813520e814aa6ceb455b514f954207707089ed9"
+hash = "aece9e71b3c72f338c3382dbdd3e04b396bbd53e37f0034fe0a0499b188cd778"
 
 [versions]
 minecraft = "1.21.1"

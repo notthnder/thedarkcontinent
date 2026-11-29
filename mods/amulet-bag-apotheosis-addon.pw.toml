@@ -1,0 +1,13 @@
+name = "Amulet Bag (Apotheosis Addon)"
+filename = "apotheosis_amulet_bag-1.21.1-1.0.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ea4a2826a0772b89cebf84d91d4a6cbb2a6233fe"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9355643
+project-id = 1598149

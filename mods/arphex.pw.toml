@@ -1,13 +1,13 @@
 name = "Arthropod Phobia Expansions + Horror Bosses / Arachnophobia"
-filename = "ArPhEx-6.0.2-beta-neoforge-1.21.1.jar"
+filename = "ArPhEx-6.0.3-beta-neoforge-1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/k0RPP4IO/versions/1GV2zrdM/ArPhEx-6.0.2-beta-neoforge-1.21.1.jar"
+url = "https://cdn.modrinth.com/data/k0RPP4IO/versions/rgMDkRP1/ArPhEx-6.0.3-beta-neoforge-1.21.1.jar"
 hash-format = "sha512"
-hash = "177618ac84a0a7135849718e10e2dffc2a00398c9b4ea1c78f2db0f84f386dfcd6e6601329e203516b85fd85e8e197caf67883f5ae068e2625e8c46a2a1952db"
+hash = "ead879cfb1ad46e23913d583b75b16fa3f9a3badd20529176738021c7420bbc3e8b7f035594aba71519a8cc3fd749cbc8dfafdcafdfd04c5fde4f3f4beb6de1d"
 
 [update]
 [update.modrinth]
 mod-id = "k0RPP4IO"
-version = "1GV2zrdM"
+version = "rgMDkRP1"

@@ -1,0 +1,13 @@
+name = "LighterCitadel Neo"
+filename = "lightercitadel-neo-1.0.0-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "05a941dd42d6216810520f0adf9bab232ff07828"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9811523
+project-id = 1830611

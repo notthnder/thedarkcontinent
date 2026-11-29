@@ -1,0 +1,13 @@
+name = "Fastvancements (Forked)"
+filename = "fastvancements-1.2.0-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "392c9c44aa66d54b63c8fa265a954e50b13987b4"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8556748
+project-id = 1635252
