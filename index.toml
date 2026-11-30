@@ -154,7 +154,11 @@ hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
 
 [[files]]
 file = "config/paxi/datapack_load_order.json"
-hash = "d0aaf3172f34275479f0669aa5b0a94b85788ae638f3062b948ec49d31c38293"
+hash = "bbab01169d3e07925f41333a8471c6216662fb1161afe4d695e200960e646b03"
+
+[[files]]
+file = "config/paxi/datapacks/Alex's Mobs Compat 1.0.zip"
+hash = "e8b21a29a591bb5d8975840a56e41d8d3db925b61e7885ed5c1d4180502f7b2c"
 
 [[files]]
 file = "config/paxi/datapacks/Aquamirae_L2H.zip"
@@ -169,12 +173,16 @@ file = "config/paxi/datapacks/CataclysmCompat1.0.zip"
 hash = "7d369d1414c5dcbd6301bc69bf27039162b2b999acd9cd5bbb2a0c1dd0d49a01"
 
 [[files]]
+file = "config/paxi/datapacks/Farmers's Delight Cutting Compat 1.2.zip"
+hash = "7cf7555ce02493a0ebe90967cc31f34f09db22e6e444ff231e3d17f6b4a78195"
+
+[[files]]
 file = "config/paxi/datapacks/IceAndFire_L2H.zip"
 hash = "e8fbaa4d4e625dd974791a58fc9e7b9cb20ab83747e6b17fe9e6747710f04a2b"
 
 [[files]]
-file = "config/paxi/datapacks/KnightedNerd's_Apoth_Overhaul.zip"
-hash = "b282668cb4c1c166064de2d80e0c9552aa7b1b410c9095345a9c516c808fb35b"
+file = "config/paxi/datapacks/Irons_Spellbooks_Compat_1.0.0.zip"
+hash = "308b1c049ee84b600ed64c64376070138cac165c63cf5a90ca618cd57f1391a4"
 
 [[files]]
 file = "config/paxi/datapacks/Macabre_L2H.zip"
@@ -423,7 +431,7 @@ hash = "78a4e1c052535a98e4d4d15576d1a9ebac0e605a0b980452139d6b81abcd88cc"
 
 [[files]]
 file = "kubejs/server_scripts/kubejsstudio/recipes.js"
-hash = "6101cfeda4bf1c0a30881042ce05c55c4c043e04496dc2ba6cc45c25b1b1cbd5"
+hash = "62c6608266bbfae229e29e228867395b3544beab97ef4694f2f7e01029244c1e"
 
 [[files]]
 file = "kubejs/server_scripts/kubejsstudio/recipes.js.bak"
@@ -509,7 +517,7 @@ metafile = true
 
 [[files]]
 file = "mods/amendments.pw.toml"
-hash = "f07d8242b916990eb13228792d6aa7c2559b9661c754eb2a518a79864ccac503"
+hash = "1062291befce9a396c939e253fdb27c0b801d618bf00d8f166c4b73970e5ab88"
 metafile = true
 
 [[files]]
@@ -954,7 +962,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-aeronautics-gadgets-and-gizmos.pw.toml"
-hash = "6721e4082a70c214687df8503287b6bb24c5e8722666bff6035d4d6fbe4f67dc"
+hash = "37be233c7ed7ad1a359eda81d89bb05f01b46132a4c29c737e1c26ddc9f5e815"
 metafile = true
 
 [[files]]
@@ -1259,7 +1267,7 @@ metafile = true
 
 [[files]]
 file = "mods/enhanced-ai.pw.toml"
-hash = "75255c1f55640cd17811b31fecf0957256ddf385ebc5a57a8d4a2d53a410377b"
+hash = "e4347b4670ed827f791e99f38f24e4503bb7ac2e4ee607d6bf7a75cafdd9cd48"
 metafile = true
 
 [[files]]
@@ -1269,7 +1277,7 @@ metafile = true
 
 [[files]]
 file = "mods/entity-model-features.pw.toml"
-hash = "4181a3b46af80350378d4eb8611be9e39dffe32794b70f0ffee4d414b0cf6a5d"
+hash = "f4a956b615a38e9ee0e94396456fd40b0c4d7e4538ff9e7c9a833d10804561d1"
 metafile = true
 
 [[files]]
@@ -1339,7 +1347,7 @@ metafile = true
 
 [[files]]
 file = "mods/fast-sounds-forked.pw.toml"
-hash = "27140504ad7bd4c2e5747aaa5fce19c866c20099145cc835fdf807d236d253e7"
+hash = "5266bf9b7809424b2d7dc4087854f28e11c4378196a07acd3c1bbdfce76efbc6"
 metafile = true
 
 [[files]]
@@ -1384,7 +1392,7 @@ metafile = true
 
 [[files]]
 file = "mods/fragmentum-neoforge.pw.toml"
-hash = "49e92bbcb8d8705b053dcf0d3be39b5224a411c8d2d38fff8643e402b56aa52d"
+hash = "59d115ad7ac689d4c3f62ab8c68c1606fb4c684232abe22dc8f1af95a8861dc5"
 metafile = true
 
 [[files]]
@@ -1419,7 +1427,7 @@ metafile = true
 
 [[files]]
 file = "mods/geckolib.pw.toml"
-hash = "90c779c96cbee752edc819258caaa6912d8decaff4befc66a0ec170b24a3fdd1"
+hash = "496f96a4d4ed8abaf356094ca3622022c1666453c32248262d7ef79973b10329"
 metafile = true
 
 [[files]]
@@ -1919,7 +1927,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "f1bfac09f701fe8ac07b10bfc3c811e951611c770cd62b4d8b60eb4ead939ef6"
+hash = "a8f6a3c7c64622a647812fcb6948f3e81202a8f6f2fe9bbd252f678df8c87cbc"
 metafile = true
 
 [[files]]
