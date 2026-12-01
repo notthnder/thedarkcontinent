@@ -477,7 +477,7 @@ metafile = true
 
 [[files]]
 file = "mods/accelerated-rendering.pw.toml"
-hash = "cee0cb55c5876c203e844b785eef8084d82e9fc951ae2bbbb3eacea6c542e804"
+hash = "eb6158cafc41cfdfd61ab48c44a876e1c265b80b7a06a4fded63999e48be168f"
 metafile = true
 
 [[files]]
@@ -652,7 +652,7 @@ metafile = true
 
 [[files]]
 file = "mods/arphex.pw.toml"
-hash = "b7fcf0cff7efdfc300192b233ccb765e1bc9dba9dc1b2a4bf18ec20c57ddddb1"
+hash = "3f3da9e418c2aa9a28c354e8cf76098af032b67c46261652e40870133cc6963e"
 metafile = true
 
 [[files]]
@@ -1267,7 +1267,7 @@ metafile = true
 
 [[files]]
 file = "mods/enhanced-ai.pw.toml"
-hash = "e4347b4670ed827f791e99f38f24e4503bb7ac2e4ee607d6bf7a75cafdd9cd48"
+hash = "f64ba7e0788198b9ed90eddbfd8bfd580a97cc44c817f053535da8e48c051892"
 metafile = true
 
 [[files]]
