@@ -652,7 +652,7 @@ metafile = true
 
 [[files]]
 file = "mods/arphex.pw.toml"
-hash = "3f3da9e418c2aa9a28c354e8cf76098af032b67c46261652e40870133cc6963e"
+hash = "b7fcf0cff7efdfc300192b233ccb765e1bc9dba9dc1b2a4bf18ec20c57ddddb1"
 metafile = true
 
 [[files]]
