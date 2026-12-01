@@ -656,6 +656,11 @@ hash = "b7fcf0cff7efdfc300192b233ccb765e1bc9dba9dc1b2a4bf18ec20c57ddddb1"
 metafile = true
 
 [[files]]
+file = "mods/arphexprocedurefix.pw.toml"
+hash = "341a4328b454e18649b6d382057687f2149d96cd1171ec5d7b04c1c9419b2cac"
+metafile = true
+
+[[files]]
 file = "mods/astemir-re-lib.pw.toml"
 hash = "4b3fc257c9fcae648740534219d3e1e6e3f3d2755ab0a0e8ad0d153e1a457261"
 metafile = true
