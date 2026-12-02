@@ -517,7 +517,7 @@ metafile = true
 
 [[files]]
 file = "mods/amendments.pw.toml"
-hash = "1062291befce9a396c939e253fdb27c0b801d618bf00d8f166c4b73970e5ab88"
+hash = "e76db58859101d54087221bef9606ec65c88ed637c6d04f66963672a72bf4132"
 metafile = true
 
 [[files]]
@@ -967,7 +967,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-aeronautics-gadgets-and-gizmos.pw.toml"
-hash = "37be233c7ed7ad1a359eda81d89bb05f01b46132a4c29c737e1c26ddc9f5e815"
+hash = "28772257b54182d8ca6470eea8d346b7d6289ba429cb53239792f91e22a3d62a"
 metafile = true
 
 [[files]]
@@ -1122,7 +1122,7 @@ metafile = true
 
 [[files]]
 file = "mods/diegesis-api.pw.toml"
-hash = "cda3fce14b3bb01b9718651ee863ebf7364fd5ff4b4988ac2eb9149808bc87d2"
+hash = "6a82f9531eae5fb9111b808a41574d3b71092fa7dbdf4fb86fd248cd67ffe7f5"
 metafile = true
 
 [[files]]
@@ -1272,7 +1272,7 @@ metafile = true
 
 [[files]]
 file = "mods/enhanced-ai.pw.toml"
-hash = "f64ba7e0788198b9ed90eddbfd8bfd580a97cc44c817f053535da8e48c051892"
+hash = "735e8b1db68697d9c583a5c9af7e2e4e3a94b0aa7e8f902bf90464502a293061"
 metafile = true
 
 [[files]]
@@ -1937,7 +1937,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "a8f6a3c7c64622a647812fcb6948f3e81202a8f6f2fe9bbd252f678df8c87cbc"
+hash = "4023d2b03e2aa543ea666bfdb12fbaa81d921ce1098f12313fcb7a0b15362acd"
 metafile = true
 
 [[files]]
