@@ -517,7 +517,7 @@ metafile = true
 
 [[files]]
 file = "mods/amendments.pw.toml"
-hash = "e76db58859101d54087221bef9606ec65c88ed637c6d04f66963672a72bf4132"
+hash = "77a64771394392c291b5eca89943972f3e9d42c0f66c01fc755d07c7a1bbc5cd"
 metafile = true
 
 [[files]]
@@ -1042,7 +1042,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-pipesn-physics.pw.toml"
-hash = "9da32bd760715dde3d9aa5f9435c09733f73d76130676f13223ec77e9c23ecff"
+hash = "d96f060ae41f03bf3e5d0f58422ec3b373fae865ac8cb844a76fce8f18e8d942"
 metafile = true
 
 [[files]]
@@ -1272,7 +1272,7 @@ metafile = true
 
 [[files]]
 file = "mods/enhanced-ai.pw.toml"
-hash = "735e8b1db68697d9c583a5c9af7e2e4e3a94b0aa7e8f902bf90464502a293061"
+hash = "37f0a4bba021184b47c9f28b0f3ce4b29bb74eb980c8538817104e580f60b4a4"
 metafile = true
 
 [[files]]
