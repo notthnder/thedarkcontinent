@@ -1,13 +1,13 @@
 name = "Backbone"
-filename = "backbone-neoforge-1.2.3.jar"
+filename = "backbone-neoforge-1.2.5.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/cUdfdzGr/versions/PLihP7TD/backbone-neoforge-1.2.3.jar"
+url = "https://cdn.modrinth.com/data/cUdfdzGr/versions/MBHIc7UB/backbone-neoforge-1.2.5.jar"
 hash-format = "sha512"
-hash = "bd017329bd4343fdb89584c709e4c65c9923d4167e22935b9ed4248db3e43f929c3e8a3d27679738af94f28dd0efb0fea2d06b33ec69274c296eead4b8886f99"
+hash = "026c2164c5e10b5c80f58e23a9bdd2d3120406881ada3dd71e291896800b916aefd498b2d59bfb4a0cd46c1da1cc0113f63ed355e18a6b0fabbe9614c8de675b"
 
 [update]
 [update.modrinth]
 mod-id = "cUdfdzGr"
-version = "PLihP7TD"
+version = "MBHIc7UB"

@@ -522,7 +522,7 @@ metafile = true
 
 [[files]]
 file = "mods/amt.pw.toml"
-hash = "7921e441efb47f6b40228c747cb2aced2ab7459fa8ea639f80806a0e194eb91d"
+hash = "14148264843748ed5bbeddcd39ef857c7e1db471f815397d148295f90e257816"
 metafile = true
 
 [[files]]
@@ -656,11 +656,6 @@ hash = "b7fcf0cff7efdfc300192b233ccb765e1bc9dba9dc1b2a4bf18ec20c57ddddb1"
 metafile = true
 
 [[files]]
-file = "mods/arphexprocedurefix.pw.toml"
-hash = "4b5f407d37d0f71920d64692845a12f93de1a38a00865035577638f9577d6fa5"
-metafile = true
-
-[[files]]
 file = "mods/astemir-re-lib.pw.toml"
 hash = "4b3fc257c9fcae648740534219d3e1e6e3f3d2755ab0a0e8ad0d153e1a457261"
 metafile = true
@@ -697,7 +692,7 @@ metafile = true
 
 [[files]]
 file = "mods/backbone.pw.toml"
-hash = "47a616944fa23bf766f6d8f28e0ecc5a0dd691752e8e82f416977ec0020669be"
+hash = "58bf5a7b8605f68eeb64a672a467e4ad0943a493d84afdc35669c4a43b9e2a20"
 metafile = true
 
 [[files]]
@@ -1027,7 +1022,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-food.pw.toml"
-hash = "73759cd3dcf7f7baee8cea99d3e8fac3dcfac8929995c5c9021384ef89566fbe"
+hash = "706804c553a014bc02915c6a5f9aaa48e79e7ab5a2ad8e28a52e1b23c5d4b8ec"
 metafile = true
 
 [[files]]
@@ -1097,7 +1092,7 @@ metafile = true
 
 [[files]]
 file = "mods/curios.pw.toml"
-hash = "36debf7653e95a855b4fedacc19027cf2e01960fc0b6d55ef2ffbffbcb455690"
+hash = "9ba9429afe373ac3b955325120adfd18d5cb342db0f7e12fb7774839a05c587d"
 metafile = true
 
 [[files]]
@@ -1272,7 +1267,7 @@ metafile = true
 
 [[files]]
 file = "mods/enhanced-ai.pw.toml"
-hash = "37f0a4bba021184b47c9f28b0f3ce4b29bb74eb980c8538817104e580f60b4a4"
+hash = "deca46e4bffb212a96be8c61f4014d2f0579f1795200a6f8d28e83a5f864a7f1"
 metafile = true
 
 [[files]]
@@ -1547,7 +1542,7 @@ metafile = true
 
 [[files]]
 file = "mods/insanelib.pw.toml"
-hash = "70e056194ca238edc829f561931a28d836c9333833d8f92193f77d89c1454f7e"
+hash = "38934d1348bdc6b0b703978177ece076771c78f74cf94e67ceba9248ae428a51"
 metafile = true
 
 [[files]]
@@ -1792,7 +1787,7 @@ metafile = true
 
 [[files]]
 file = "mods/living-wind.pw.toml"
-hash = "a9e2b0ccedaff36babb48c0fd10edc0920ddfd57e31844460e861a27696938c4"
+hash = "a7dbcccfe54c84544a749badf32a90bbf45bdc7eba6d5442be81f35bcf79952e"
 metafile = true
 
 [[files]]
