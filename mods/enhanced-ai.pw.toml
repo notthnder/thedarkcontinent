@@ -1,13 +1,13 @@
 name = "Enhanced AI"
-filename = "enhancedai-4.3.7.1.jar"
+filename = "enhancedai-4.3.8.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "36411d64d030cf6dbced3643431a3957d0f54e0e"
+hash = "cb9e971dea1ab5e01f2708a307c4c66abef07fba"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9973196
+file-id = 9984174
 project-id = 515276

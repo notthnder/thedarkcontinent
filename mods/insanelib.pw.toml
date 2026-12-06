@@ -1,13 +1,13 @@
 name = "InsaneLib"
-filename = "insanelib-2.5.5.0.jar"
+filename = "insanelib-2.5.7.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "a1e2ecf03b27b3859d30d408c1c5b9b16e23d750"
+hash = "4bbbf5267e775505e7ba4d5cfe9fc026436af028"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9978315
+file-id = 10078796
 project-id = 465109

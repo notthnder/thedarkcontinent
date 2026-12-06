@@ -1,13 +1,13 @@
 name = "Places"
-filename = "places-0.5.5-neoforge-1.21.1.jar"
+filename = "places-0.5.6-neoforge-1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/Ic0nDh2h/versions/Qeq2ckbB/places-0.5.5-neoforge-1.21.1.jar"
+url = "https://cdn.modrinth.com/data/Ic0nDh2h/versions/7si5YVQD/places-0.5.6-neoforge-1.21.1.jar"
 hash-format = "sha512"
-hash = "c01acd2ae9dc3030e99b32c5072c4d30d6bea525d14ab66ce3e1686c7a6974fa769e223052c780464ea2a24f09a5a4ef667999332d8d04867c5070426e19acad"
+hash = "3d3316f154bd355adcc4548c10664f0fb1e11e8375988140583274cd12baaa00643e02aeed1b290b4f74132212612ad224391ad918faf66b0f651d7cb2c7690f"
 
 [update]
 [update.modrinth]
 mod-id = "Ic0nDh2h"
-version = "Qeq2ckbB"
+version = "7si5YVQD"

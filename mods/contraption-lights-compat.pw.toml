@@ -1,13 +1,13 @@
 name = "Contraption Lights Compat"
-filename = "contraption_lights_compat-2.6.0.jar"
+filename = "contraption_lights_compat-2.7.0.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "6ad6a8048c7038427a4f869699e7dc2fe9658d60"
+hash = "0b0dc969b09b765eb42fcec1395cad7a79bae570"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9278251
+file-id = 10018145
 project-id = 1679198

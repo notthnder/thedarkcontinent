@@ -1,13 +1,13 @@
 name = "Lisa (Inspired by the interactive teaser \"P.T.\")"
-filename = "lisa-fabric-2.0.15.jar"
+filename = "lisa-fabric-2.0.16.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/g063piCq/versions/pPv8Yt17/lisa-fabric-2.0.15.jar"
+url = "https://cdn.modrinth.com/data/g063piCq/versions/fVsiZ8Ze/lisa-fabric-2.0.16.jar"
 hash-format = "sha512"
-hash = "227c4f3b03aff982d227553775040aabd116179180c291544ebe5388d505b8acf32813fd66e4cee7c36158773b02c92d7f9d5585a9b4cee1bff867d1851abae7"
+hash = "1b30f11df46b9b4fabae4fa6865f37c5fac05b7d83d80a946e3fab848a0c77b4cb17ee1b4e6aeeaa47ac40a5df09700f3cbd609b0b2f961c865c2be7b463131b"
 
 [update]
 [update.modrinth]
 mod-id = "g063piCq"
-version = "pPv8Yt17"
+version = "fVsiZ8Ze"

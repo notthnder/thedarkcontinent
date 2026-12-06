@@ -1,13 +1,13 @@
 name = "The Beyond - Isleweaver Addon"
-filename = "isleweaver-0.0.3b-InDev.jar"
+filename = "isleweaver-0.0.4-InDev-1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "a0a9202f0c41b127629bb82ff849bad03ad6eb49"
+hash = "388478f448fbfc87a529d44dba06e901c20907be"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9224612
+file-id = 10096359
 project-id = 1563324

@@ -1,13 +1,13 @@
 name = "Ender Trigon Unofficial"
-filename = "ender_trigon_unofficial-1.21.1-neoforge-1.0.3.jar"
+filename = "ender_trigon_unofficial-1.21.1-neoforge-1.0.4.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "44bafc9932058348e3070ba1e412a839f9a9f737"
+hash = "1f90c82c5dd3ed9a2867071c08b14bd974e57520"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9753341
+file-id = 10079180
 project-id = 1630768

@@ -5,7 +5,7 @@ enableEquipmentDatapack = true
 [scaling]
 	# Default: 0.03
 	# Range: 0.0 ~ 1000.0
-	healthFactor = 0.03
+	healthFactor = 0.02
 	exponentialHealth = false
 	# Default: 0.02
 	# Range: 0.0 ~ 1000.0
@@ -198,16 +198,16 @@ enableEquipmentDatapack = true
 [traits]
 	# Default: 0.2
 	# Range: 0.0 ~ 1000.0
-	tankHealth = 0.2
+	tankHealth = 0.1
 	# Default: 4.0
 	# Range: 0.0 ~ 1000.0
-	tankArmor = 3.0
+	tankArmor = 1.0
 	# Default: 4.0
 	# Range: 0.0 ~ 1000.0
-	tankTough = 3.0
+	tankTough = 1.0
 	# Default: 0.2
 	# Range: 0.0 ~ 1000.0
-	speedy = 0.2
+	speedy = 0.05
 	# Default: 0.01
 	# Range: 0.0 ~ 1000.0
 	regen = 0.005
@@ -216,10 +216,10 @@ enableEquipmentDatapack = true
 	adaptFactor = 0.5
 	# Default: 0.1
 	# Range: 0.0 ~ 1000.0
-	reflectFactor = 0.05
+	reflectFactor = 0.01
 	# Default: 200
 	# Range: 1 ~ 60000
-	dispellTime = 200
+	dispellTime = 40
 	# Default: 5
 	# Range: 0 ~ 3000
 	fieryTime = 5
@@ -255,42 +255,42 @@ enableEquipmentDatapack = true
 	curseTime = 200
 	# Default: 100
 	# Range: 0 ~ 3000
-	teleportDuration = 100
+	teleportDuration = 400
 	# Default: 16
 	# Range: 0 ~ 64
-	teleportRange = 16
+	teleportRange = 8
 	# Default: 10
 	# Range: 0 ~ 64
-	repellRange = 10
+	repellRange = 5
 	# Default: 0.15
 	# Range: 0.0 ~ 1.0
 	repellStrength = 0.15
 	# Default: 0.1
 	# Range: 0.0 ~ 1.0
-	corrosionDurability = 0.1
+	corrosionDurability = 0.01
 	# Default: 0.25
 	# Range: 0.0 ~ 1.0
-	corrosionDamage = 0.25
+	corrosionDamage = 0.05
 	# Default: 0.05
 	# Range: 0.0 ~ 1.0
-	erosionDurability = 0.05
+	erosionDurability = 0.005
 	# Default: 0.25
 	# Range: 0.0 ~ 1.0
-	erosionDamage = 0.25
+	erosionDamage = 0.05
 	# Default: 20
 	# Range: 1 ~ 1000
-	ragnarokTime = 20
+	ragnarokTime = 3
 	ragnarokSealBackpack = false
 	ragnarokSealSlotAdder = false
 	# Default: 6
 	# Range: 1 ~ 10000
-	killerAuraDamage = 6
+	killerAuraDamage = 3
 	# Default: 6
 	# Range: 1 ~ 32
 	killerAuraRange = 6
 	# Default: 120
 	# Range: 1 ~ 10000
-	killerAuraInterval = 120
+	killerAuraInterval = 400
 	# Default: 40
 	# Range: 1 ~ 10000
 	shulkerInterval = 40
@@ -299,13 +299,13 @@ enableEquipmentDatapack = true
 	explodeShulkerInterval = 60
 	# Default: 0.1
 	# Range: 0.0 ~ 100.0
-	drainDamage = 0.1
+	drainDamage = 0.05
 	# Default: 0.5
 	# Range: 0.0 ~ 100.0
 	drainDuration = 0.5
 	# Default: 1200
 	# Range: 0 ~ 10000
-	drainDurationMax = 1200
+	drainDurationMax = 400
 	# Default: 100
 	# Range: 0 ~ 3000
 	counterStrikeDuration = 100
@@ -320,26 +320,26 @@ enableEquipmentDatapack = true
 	pullingStrength = 0.15
 	# Default: 0.02
 	# Range: 0.0 ~ 1.0
-	reprintDamage = 0.02
+	reprintDamage = 0.005
 	# Default: 10
 	# Range: 0 ~ 10000
-	reprintBypass = 10
+	reprintBypass = 5
 	#Example: 0.5 means +2% per level damage bonus becoming +1% per level
 	# Default: 0.5
 	# Range: 0.0 ~ 1.0
-	dispellDamageFactor = 0.5
+	dispellDamageFactor = 0.1
 	#Example: 0.5 means +2% per level damage bonus becoming +1% per level
 	# Default: 0.5
 	# Range: 0.0 ~ 1.0
-	dementorDamageFactor = 0.5
+	dementorDamageFactor = 0.1
 	#Example: 0.5 means +2% per level damage bonus becoming +1% per level
 	# Default: 0.5
 	# Range: 0.0 ~ 1.0
-	killerAuraDamageFactor = 0.5
+	killerAuraDamageFactor = 0.1
 	#Example: 0.5 means +2% per level damage bonus becoming +1% per level
 	# Default: 0.25
 	# Range: 0.0 ~ 1.0
-	grenadeDamageFactor = 0.25
+	grenadeDamageFactor = 0.05
 	#Magic damage will take a log with base of this config number
 	#Example: 1.1 means 100 -> 48, 1000 -> 72
 	#Example: 2 means 16 -> 4, 1024 -> 10
@@ -362,7 +362,7 @@ enableEquipmentDatapack = true
 	moonwalkRange = 10
 	# Default: 24
 	# Range: 0 ~ 100
-	arenaRange = 24
+	arenaRange = 12
 
 [toggle]
 	allow_tank = true
