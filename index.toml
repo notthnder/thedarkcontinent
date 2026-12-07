@@ -1166,6 +1166,11 @@ hash = "b6142fd00a11a278f216d95b29e579cfdb42f057ae05a611f9f1ed9a7cc40cf2"
 metafile = true
 
 [[files]]
+file = "mods/drop-guard-fabric.pw.toml"
+hash = "df4c46a073d6228d46fd4b0b2a4087f618c1cb87722fbac7903ec660040f755f"
+metafile = true
+
+[[files]]
 file = "mods/dungeon-now-loading-1-21-1-port.pw.toml"
 hash = "26add9eceda3443f51fb36e6d9c0261d3b5a1bdc3b60854f8481be0e3819cdcf"
 metafile = true
@@ -2438,11 +2443,6 @@ metafile = true
 [[files]]
 file = "mods/true-darkness-biomes.pw.toml"
 hash = "b5edde6b5dac18c794751eab64c2332b4d5d647d80ec45a7dad5dba5f84a3010"
-metafile = true
-
-[[files]]
-file = "mods/true-favorite-items.pw.toml"
-hash = "84e0cbdc8a5e6c6f97ee709745af44901984b70bec69f850a5c8c5ed2df9da81"
 metafile = true
 
 [[files]]

@@ -1,0 +1,13 @@
+name = "DropGuard"
+filename = "drop-guard-2.9.5+mc1.21.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/bpmsU9qg/versions/Hg8sjImN/drop-guard-2.9.5%2Bmc1.21.1.jar"
+hash-format = "sha512"
+hash = "f0cf1ae2c52bf4cbd892d35770ab7d2be172ec8e757d658deb23310a173a0b6fe612d06b9b7f5f8784aebe3ca6c8ae03b655a56e36ab7d672bd475ca7ce9a8f1"
+
+[update]
+[update.modrinth]
+mod-id = "bpmsU9qg"
+version = "Hg8sjImN"
