@@ -1,13 +1,13 @@
 name = "Inventory ToDo"
-filename = "inventorytodo-neoforge-1.21.1-1.4.0.jar"
+filename = "inventorytodo-neoforge-1.21.1-1.4.2.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "9a1b72cd7deb127d1428c642d1c3e2f71698d1ed"
+hash = "94bec7bad05c20b9048800536ba7b52aac0ec57d"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10083730
+file-id = 10120460
 project-id = 1801027

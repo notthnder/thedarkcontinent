@@ -1,13 +1,13 @@
 name = "[AMT] | Alex's Mobs: Tweaks"
-filename = "alex-mobs-tweaks-omni-1.3.8.jar"
+filename = "alex-mobs-tweaks-omni-1.3.9.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "956bf521eb51319887ca222ef3d30dcbb617cedd"
+hash = "a2862c08563ad563c99ce1c90055a745fcc5d0ef"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9975444
+file-id = 10118487
 project-id = 1611566
